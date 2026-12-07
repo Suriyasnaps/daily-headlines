@@ -1,0 +1,49 @@
+{
+  "per_feed": 5,
+  "categories": {
+    "India": [
+      {"name": "The Hindu", "url": "https://www.thehindu.com/news/national/feeder/default.rss"},
+      {"name": "NDTV", "url": "https://feeds.feedburner.com/ndtvnews-top-stories"},
+      {"name": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"}
+    ],
+    "World": [
+      {"name": "BBC World", "url": "http://feeds.bbci.co.uk/news/world/rss.xml"},
+      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml"},
+      {"name": "The Guardian", "url": "https://www.theguardian.com/world/rss"}
+    ],
+    "Business & Economy": [
+      {"name": "The Hindu BusinessLine", "url": "https://www.thehindu.com/business/feeder/default.rss"},
+      {"name": "BBC Business", "url": "http://feeds.bbci.co.uk/news/business/rss.xml"}
+    ],
+    "Technology": [
+      {"name": "BBC Tech", "url": "http://feeds.bbci.co.uk/news/technology/rss.xml"},
+      {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
+      {"name": "Hacker News", "url": "https://hnrss.org/frontpage"}
+    ],
+    "Science": [
+      {"name": "The Hindu Sci-Tech", "url": "https://www.thehindu.com/sci-tech/feeder/default.rss"},
+      {"name": "BBC Science", "url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml"}
+    ],
+    "Space": [
+      {"name": "NASA", "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"}
+    ],
+    "Health": [
+      {"name": "BBC Health", "url": "http://feeds.bbci.co.uk/news/health/rss.xml"},
+      {"name": "The Hindu Health", "url": "https://www.thehindu.com/sci-tech/health/feeder/default.rss"}
+    ],
+    "Environment": [
+      {"name": "The Guardian Environment", "url": "https://www.theguardian.com/environment/rss"}
+    ],
+    "Sports": [
+      {"name": "BBC Sport", "url": "http://feeds.bbci.co.uk/sport/rss.xml"},
+      {"name": "The Hindu Sport", "url": "https://www.thehindu.com/sport/feeder/default.rss"}
+    ],
+    "Cricket": [
+      {"name": "ESPNcricinfo", "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml"}
+    ],
+    "Entertainment": [
+      {"name": "BBC Entertainment", "url": "http://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"},
+      {"name": "The Hindu Entertainment", "url": "https://www.thehindu.com/entertainment/feeder/default.rss"}
+    ]
+  }
+}
